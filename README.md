@@ -56,7 +56,3 @@ The full prompt is stored in [prompt.txt](./prompt.txt).
 5. The AI will provide **helpful, non-revealing debugging guidance**.  
 
 ---
-
-## 📧 Submission Instructions
-Push this repo to GitHub (or upload to Google Drive) and share the link via email:  
-**pythonsupport@fossee.in**
